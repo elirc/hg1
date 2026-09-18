@@ -1,6 +1,6 @@
 # Domain map
 
-Status: proposed, 2026-09-16.
+Status: accepted, 2026-09-18.
 
 Each domain is a module in `apps/api/src/modules`, a set of tables, and an owner. Ownership is enforced through
 `CODEOWNERS`. The people are described in [team.md](team.md).

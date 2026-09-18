@@ -1,6 +1,6 @@
 # ADR 3: Server-side sessions in cookies, not JWTs
 
-- **Status:** Proposed, 2026-09-15
+- **Status:** Accepted, 2026-09-18
 - **Deciders:** Devon Okafor, Marta Lindqvist, Sofia Marin
 
 ## Context

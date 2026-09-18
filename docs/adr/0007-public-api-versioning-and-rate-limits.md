@@ -1,6 +1,6 @@
 # ADR 7: A separate, versioned public API with rate limits in Redis
 
-- **Status:** Proposed, 2026-09-16
+- **Status:** Accepted, 2026-09-18
 - **Deciders:** Noah Fischer, Marta Lindqvist, Priya Raman
 
 ## Context

@@ -1,6 +1,6 @@
 # ADR 8: Billing behind a provider port and an idempotent webhook inbox
 
-- **Status:** Proposed, 2026-09-16
+- **Status:** Accepted, 2026-09-18
 - **Deciders:** Luke Brennan, Devon Okafor, Marta Lindqvist
 
 ## Context

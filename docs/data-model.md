@@ -1,6 +1,6 @@
 # Data model
 
-Status: proposed, 2026-09-16. The Prisma schema in `packages/db` becomes the source of truth once it exists.
+Status: accepted, 2026-09-18. The Prisma schema in `packages/db` becomes the source of truth once it exists.
 
 ## Conventions
 

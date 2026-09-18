@@ -1,6 +1,6 @@
 # ADR 6: Search and lists stay in Postgres, with keyset pagination
 
-- **Status:** Proposed, 2026-09-16
+- **Status:** Accepted, 2026-09-18
 - **Deciders:** Tomas Herrera, Marta Lindqvist, Priya Raman
 
 ## Context

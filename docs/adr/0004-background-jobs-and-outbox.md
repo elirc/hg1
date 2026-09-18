@@ -1,6 +1,6 @@
 # ADR 4: BullMQ jobs fed by a transactional outbox
 
-- **Status:** Proposed, 2026-09-15
+- **Status:** Accepted, 2026-09-18
 - **Deciders:** Hana Kobayashi, Marta Lindqvist, Priya Raman
 
 ## Context

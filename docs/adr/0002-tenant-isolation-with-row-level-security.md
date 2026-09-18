@@ -1,6 +1,6 @@
 # ADR 2: Postgres row-level security isolates tenants, behind one `TenantDb`
 
-- **Status:** Proposed, 2026-09-14
+- **Status:** Accepted, 2026-09-18
 - **Deciders:** Marta Lindqvist, Devon Okafor, Tomas Herrera
 
 ## Context

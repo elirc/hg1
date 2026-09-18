@@ -1,6 +1,6 @@
 # ADR 5: Workflows are per-project data, with append-only ticket history
 
-- **Status:** Proposed, 2026-09-16
+- **Status:** Accepted, 2026-09-18
 - **Deciders:** Priya Raman, Tomas Herrera, Noah Fischer
 
 ## Context

@@ -1,6 +1,6 @@
 # Architecture
 
-Status: proposed, 2026-09-16. Owner: Marta Lindqvist (Staff, Platform).
+Status: accepted, 2026-09-18. Owner: Marta Lindqvist (Staff, Platform).
 
 This page says how Trackwise fits together and which rules hold everywhere. The reasons behind the larger
 choices are in the [ADRs](adr/README.md). Table-level detail is in the [data model](data-model.md).
